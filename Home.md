@@ -1,11 +1,10 @@
-
 Hinder is a Google reCaptcha implementation for various EE forms
 
 ## Use if:
 You want to use Google's reCaptcha on the EE simple email form, comment form or member login form.
 
 ## How to use
- - Install the extension
+ - Install the extension (extract the files to `/system/user/addons/hinder`)
  - Fill in the settings
  - Turn off the EE built in captcha
  - Add this to your template where you want the captcha to appear `{exp:hinder}`
@@ -15,6 +14,7 @@ You want to use Google's reCaptcha on the EE simple email form, comment form or 
 ## Changelog
 2.2 - 2021-06-15
  - add support for multiple languages (thanks to @benoitlemay 👍)
+ - fix error message displayed on install
 
 2.1.1 - 2020-11-18
  - fixes a bug when special characters are used in the error message box
